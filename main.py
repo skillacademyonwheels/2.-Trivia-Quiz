@@ -3,7 +3,10 @@ import requests
 
 # Trivia API endpoint
 
-url = "https://opentdb.com/api.php?amount=5&type=multiple"  # Fetch 5 questions
+# url = "https://opentdb.com/api.php?amount=5&type=multiple"  # Fetch 5 questions
+# url = "https://opentdb.com/api.php?amount=10&category=18&difficulty=medium&type=multiple"
+# url = "https://opentdb.com/api.php?amount=10&category=22&difficulty=medium&type=multiple"
+url = "https://opentdb.com/api.php?amount=5&category=11&difficulty=medium&type=multiple"
 
 
 # Send GET request to fetch trivia questions
@@ -63,3 +66,4 @@ else:
 
     print("Failed to retrieve trivia")
 
+# https://github.com/skillacademyonwheels/2.-Trivia-Quiz.git
